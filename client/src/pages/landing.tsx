@@ -201,12 +201,6 @@ export default function Landing() {
                   </div>
                   <span>Basic organization</span>
                 </li>
-                <li className="flex items-center">
-                  <div className="w-5 h-5 bg-primary rounded-full flex items-center justify-center mr-3">
-                    <span className="text-primary-foreground text-xs">✓</span>
-                  </div>
-                  <span>Content moderation</span>
-                </li>
               </ul>
               <Button 
                 className="w-full bg-muted hover:bg-muted/80 text-foreground"
